@@ -1,6 +1,6 @@
 ---
 layout: post
-title:  "Smash 64 the manga"
+title:  "Umihara Kawase manga updates"
 date:   2026-12-30 09:30:00 +1000
 categories: update
 ---
