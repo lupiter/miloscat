@@ -15,6 +15,8 @@ collections:
   scanlations:
     output: true
     sort_by: property
+  posts:
+    output: true
 
 links:
   - url: https://www.twitch.tv/miloscatter
